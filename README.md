@@ -63,14 +63,3 @@ git push -u origin main
 Phaser 負責場景與更新，既有 Canvas 繪圖透過 Phaser Canvas Texture 顯示。斜坡使用自訂表面與碰撞計算，適合此遊戲的曲線地形。素材以程式繪製，無需額外圖片或音檔。
 
 已測試建置、Node.js 物理與狀態流程，並在瀏覽器檢查標題、派對選物、放置、倒數、金幣模式與大廳。完整雙人通關與人工遊玩平衡仍需實際玩家驗收。第三方美術及特效 Skills 尚未安裝或驗證。
-
-## 發布可遊玩的 GitHub Pages 網址
-
-專案已包含 .github/workflows/pages.yml。將原始碼推送到 GitHub 的 main 分支後，工作流程會測試、建置並發布 dist/。
-
-1. 在 GitHub 儲存庫開啟 Settings → Pages。
-2. 在 Build and deployment 的 Source 選擇 GitHub Actions。
-3. 在 Actions 查看 Publish game to GitHub Pages 的執行結果。若首次推送時尚未啟用 Pages，設定後可用 Run workflow 手動執行。
-4. 成功後，Pages 頁面會顯示遊戲網址，格式通常為 https://你的帳號.github.io/儲存庫名稱/ 。
-
-vite.config.js 已設定相對路徑，支援儲存庫子路徑。請勿直接上傳 ZIP 檔代替解壓縮後的原始碼。Pages 網站通常可公開存取，請先確認適合公開的內容及素材權利。
