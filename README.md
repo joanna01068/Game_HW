@@ -1,4 +1,4 @@
-# 超級浣熊羊 · Ultimate Sheep Raccoon
+# 超級浣熊羊
 
 2D 單車建造與特技競速遊戲。使用 Phaser 3、JavaScript、Vite 與 Web Audio API，在桌面瀏覽器遊玩。
 
