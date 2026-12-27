@@ -1,0 +1,11 @@
+:root{font-family:Inter,"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:#edf3ec;background:#172735;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-width:320px;background:radial-gradient(ellipse at 15% 0%,#345468 0,transparent 48%),#172735;min-height:100vh}
+.shell{max-width:1440px;margin:auto;padding:24px clamp(16px,3.5vw,52px) 16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:13px}.mark{display:grid;place-items:center;width:52px;height:52px;background:#e4d1aa;border:2px solid #fff1ce;border-radius:17px;font-size:30px;box-shadow:0 4px 0 #a28b69}
+.eyebrow,footer,.num{font-size:10px;letter-spacing:.18em;font-weight:800;color:#b5c7c3}.eyebrow{color:#e4d1aa}h1{font-size:clamp(24px,3vw,36px);line-height:1.2;margin:2px 0 0;letter-spacing:.06em}
+nav{display:flex;gap:8px;flex-wrap:wrap}button{font:inherit;font-size:14px;font-weight:700;cursor:pointer;color:#eaf3ef;background:#304657;border:1px solid #526878;border-radius:10px;padding:10px 15px}button:hover{background:#405c6f}button:focus-visible{outline:3px solid #ffdf87;outline-offset:3px}.primary{background:#e6d2a7;color:#263743;border-color:#f8e5bd}.primary:hover{background:#f5e2b9}
+.stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:18px;background:#24384b;box-shadow:0 0 0 3px #d7c29d,0 0 0 7px #344858,0 16px 40px #101c2877}
+.stage canvas{display:block;max-width:100%;max-height:100%;touch-action:none}
+.guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}.guide>div{background:#263c4b;border:1px solid #415868;border-radius:13px;padding:14px 17px}.num{color:#e4d1aa}h2{display:inline;margin-left:9px;font-size:16px}.guide p{font-size:14px;color:#c6d6d5;line-height:1.65;margin:7px 0 0}kbd{font:700 12px system-ui;background:#172735;border:1px solid #526878;border-radius:4px;padding:1px 5px;color:#f6e5c3}footer{margin-top:18px;text-align:right}footer span{padding:0 4px}
+@media(max-width:700px){.shell{padding:16px 12px}.guide{grid-template-columns:1fr}.top{margin-bottom:14px}button{padding:8px 10px}.stage{border-radius:10px}}

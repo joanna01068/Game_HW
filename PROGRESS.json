@@ -1,0 +1,14 @@
+{
+  "project": "超級浣熊羊",
+  "currentStage": "驗收",
+  "gameType": "2D建造與單車競速",
+  "gddProvided": true,
+  "gddApprovedForImplementation": true,
+  "prototype": "implemented",
+  "build": "passed",
+  "automatedTests": "passed",
+  "browserSmokeTest": "passed",
+  "npmAudit": "0 vulnerabilities",
+  "status": "completed_with_limitations",
+  "pending": ["完整雙人遊玩驗收", "全金幣人工通關", "長時間平衡測試", "第三方 Skills 驗證", "上傳至使用者 GitHub 儲存庫"]
+}
